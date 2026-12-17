@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "pricesentry": {
+      "url": "https://pricesentry.listingrail.com/mcp/rpc",
+      "headers": {
+        "Authorization": "Bearer YOUR_PRICESENTRY_API_KEY"
+      }
+    }
+  }
+}

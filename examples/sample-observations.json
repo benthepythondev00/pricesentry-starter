@@ -1,0 +1,47 @@
+{
+  "count": 2,
+  "results": [
+    {
+      "source_url": "https://example-store.myshopify.com/products/espresso-grinder?variant=401001",
+      "domain": "example-store.myshopify.com",
+      "platform": "shopify",
+      "fetch_status": "ok",
+      "title": "Espresso Grinder",
+      "matched_sku": "GRIND-PRO-BLK",
+      "matched_variant_id": "401001",
+      "matched_variant_title": "Matte Black / 110V",
+      "available_variants": [],
+      "currency": "USD",
+      "advertised_price": 179.0,
+      "stock_state": "in_stock",
+      "checkout_discount_excluded": false,
+      "checkout_discount_note": null,
+      "review_flag": null,
+      "observed_at": "2026-12-17T08:00:00+00:00",
+      "verified_at": "2026-12-17T08:00:00+00:00",
+      "http_status": 200,
+      "raw_error": null
+    },
+    {
+      "source_url": "https://example-store.myshopify.com/products/gooseneck-kettle?variant=402001",
+      "domain": "example-store.myshopify.com",
+      "platform": "shopify",
+      "fetch_status": "ok",
+      "title": "Gooseneck Kettle",
+      "matched_sku": "KETTLE-MATTE",
+      "matched_variant_id": "402001",
+      "matched_variant_title": "Matte Black",
+      "available_variants": [],
+      "currency": "USD",
+      "advertised_price": 89.0,
+      "stock_state": "sold_out",
+      "checkout_discount_excluded": false,
+      "checkout_discount_note": null,
+      "review_flag": null,
+      "observed_at": "2026-12-17T08:00:00+00:00",
+      "verified_at": "2026-12-17T08:00:00+00:00",
+      "http_status": 200,
+      "raw_error": null
+    }
+  ]
+}

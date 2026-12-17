@@ -1,0 +1,148 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://pricesentry.listingrail.com/schema/observation.schema.json",
+  "title": "PriceSentry observation",
+  "description": "One read-only price and stock observation returned by POST https://pricesentry.listingrail.com/api/check.",
+  "type": "object",
+  "required": [
+    "source_url",
+    "domain",
+    "platform",
+    "fetch_status",
+    "stock_state",
+    "observed_at"
+  ],
+  "properties": {
+    "source_url": {
+      "type": "string",
+      "format": "uri"
+    },
+    "domain": {
+      "type": "string"
+    },
+    "platform": {
+      "type": "string",
+      "enum": [
+        "shopify",
+        "woocommerce",
+        "amazon",
+        "ebay",
+        "generic"
+      ]
+    },
+    "fetch_status": {
+      "type": "string",
+      "enum": [
+        "ok",
+        "http_error",
+        "timeout",
+        "parse_error",
+        "mismatch",
+        "ambiguous",
+        "currency_mismatch"
+      ]
+    },
+    "title": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "matched_sku": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "matched_variant_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "matched_variant_title": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "available_variants": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "type": "object"
+      }
+    },
+    "currency": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "advertised_price": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "stock_state": {
+      "type": "string",
+      "enum": [
+        "in_stock",
+        "sold_out",
+        "unknown"
+      ]
+    },
+    "checkout_discount_excluded": {
+      "type": "boolean"
+    },
+    "checkout_discount_note": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "review_flag": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "enum": [
+        "variant_mismatch",
+        "ambiguous",
+        "currency_mismatch",
+        "stale",
+        "unavailable",
+        "checkout_discount",
+        null
+      ]
+    },
+    "observed_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "verified_at": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date-time"
+    },
+    "http_status": {
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "raw_error": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  },
+  "additionalProperties": false
+}
